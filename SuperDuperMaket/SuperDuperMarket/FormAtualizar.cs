@@ -13,7 +13,7 @@ namespace SuperDuperMarket
 {
     public partial class FormAtualizar : Form
     {
-        //private string connString = "Host=localhost;Username=postgres;Password=1307;Database=dbsuperduper";
+        ////Chamando a função get da classe Conexao.
         static string connString = Conexao.ConnString;
         string nomeParaModif;
         double valorParaModif;

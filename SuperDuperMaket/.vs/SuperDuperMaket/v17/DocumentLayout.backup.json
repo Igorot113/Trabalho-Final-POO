@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|c:\\users\\aquin\\desktop\\superdupermarket\\superdupermaket\\superdupermarket\\formread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|solutionrelative:superdupermarket\\formread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|c:\\users\\aquin\\desktop\\superdupermarket\\superdupermaket\\superdupermarket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|solutionrelative:superdupermarket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -23,7 +19,11 @@
       "RelativeMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|solutionrelative:superdupermarket\\formdeletar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|c:\\users\\aquin\\desktop\\superdupermarket\\superdupermaket\\superdupermarket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|c:\\users\\aquin\\desktop\\superdupermarket\\superdupermaket\\superdupermarket\\formread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|solutionrelative:superdupermarket\\formread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\superdupermarket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{B764B655-FEAD-4EFC-B439-65D272190F5F}|SuperDuperMarket\\SuperDuperMarket.csproj|solutionrelative:superdupermarket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -50,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
@@ -68,15 +68,15 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "FormRead.cs [Projeto]",
+              "Title": "FormRead.cs [Design]",
               "DocumentMoniker": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormRead.cs",
               "RelativeDocumentMoniker": "SuperDuperMarket\\FormRead.cs",
-              "ToolTip": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormRead.cs [Projeto]",
-              "RelativeToolTip": "SuperDuperMarket\\FormRead.cs [Projeto]",
+              "ToolTip": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormRead.cs [Design]",
+              "RelativeToolTip": "SuperDuperMarket\\FormRead.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-13T22:02:49.212Z",
               "IsPinned": true,
-              "EditorCaption": " [Projeto]"
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
@@ -123,65 +123,65 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "FormAtualizar.cs",
               "DocumentMoniker": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormAtualizar.cs",
               "RelativeDocumentMoniker": "SuperDuperMarket\\FormAtualizar.cs",
               "ToolTip": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormAtualizar.cs",
               "RelativeToolTip": "SuperDuperMarket\\FormAtualizar.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAowFQAAABMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-12T16:25:05.305Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "FormDeletar.cs",
               "DocumentMoniker": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormDeletar.cs",
               "RelativeDocumentMoniker": "SuperDuperMarket\\FormDeletar.cs",
               "ToolTip": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormDeletar.cs",
               "RelativeToolTip": "SuperDuperMarket\\FormDeletar.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAmwEIAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-12T16:24:58.178Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "FormRead.cs",
               "DocumentMoniker": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormRead.cs",
               "RelativeDocumentMoniker": "SuperDuperMarket\\FormRead.cs",
               "ToolTip": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormRead.cs",
               "RelativeToolTip": "SuperDuperMarket\\FormRead.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFIAAAB3AAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwC4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-12T16:24:02.848Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "FormCreate.cs",
               "DocumentMoniker": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormCreate.cs",
               "RelativeDocumentMoniker": "SuperDuperMarket\\FormCreate.cs",
               "ToolTip": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\FormCreate.cs",
               "RelativeToolTip": "SuperDuperMarket\\FormCreate.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAYwD8AAAB0AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-12T14:57:40.271Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\Form1.cs",
               "RelativeDocumentMoniker": "SuperDuperMarket\\Form1.cs",
               "ToolTip": "C:\\Users\\aquin\\Desktop\\SuperDuperMarket\\SuperDuperMaket\\SuperDuperMarket\\Form1.cs",
               "RelativeToolTip": "SuperDuperMarket\\Form1.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAswBcAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-11T02:10:23.86Z",
               "EditorCaption": ""

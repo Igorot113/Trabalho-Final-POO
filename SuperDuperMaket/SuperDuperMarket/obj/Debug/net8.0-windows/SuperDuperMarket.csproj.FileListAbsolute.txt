@@ -24,3 +24,4 @@ C:\Users\aquin\Desktop\SuperDuperMarket\SuperDuperMaket\SuperDuperMarket\obj\Deb
 C:\Users\aquin\Desktop\SuperDuperMarket\SuperDuperMaket\SuperDuperMarket\obj\Debug\net8.0-windows\SuperDuperMarket.FormDeletar.resources
 C:\Users\aquin\Desktop\SuperDuperMarket\SuperDuperMaket\SuperDuperMarket\obj\Debug\net8.0-windows\SuperDuperMarket.FormRead.resources
 C:\Users\aquin\Desktop\SuperDuperMarket\SuperDuperMaket\SuperDuperMarket\obj\Debug\net8.0-windows\SuperDuperMarket.Form1.resources
+C:\Users\aquin\Desktop\SuperDuperMarket\SuperDuperMaket\SuperDuperMarket\obj\Debug\net8.0-windows\SuperDuperMarket.sourcelink.json

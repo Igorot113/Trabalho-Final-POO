@@ -44,7 +44,7 @@ namespace SuperDuperMarket
     }
     public class Produto
     {
-        //private static string connString = "Host=localhost;Username=postgres;Password=1307;Database=dbsuperduper";
+        //Chamando a função get da classe Conexao.
         private static string connString = Conexao.ConnString;
         public string Nome { get; set; }
         public double Valor { get; set; }

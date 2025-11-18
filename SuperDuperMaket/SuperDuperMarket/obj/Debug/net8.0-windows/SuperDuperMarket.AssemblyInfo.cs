@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SuperDuperMarket")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5dcd214b1ee20144a7b1b5e0b76b58b6bf5a5fe4")]
 [assembly: System.Reflection.AssemblyProductAttribute("SuperDuperMarket")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SuperDuperMarket")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

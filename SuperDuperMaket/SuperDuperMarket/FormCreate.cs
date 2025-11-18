@@ -14,7 +14,7 @@ namespace SuperDuperMarket
 {
     public partial class FormCreate : Form
     {
-        //private string connString = "Host=localhost;Username=postgres;Password=1307;Database=dbsuperduper";
+        ////Chamando a função get da classe Conexao.
         private static string connString = Conexao.ConnString;
         public FormCreate()
         {

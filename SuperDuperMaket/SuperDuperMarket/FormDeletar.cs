@@ -15,7 +15,7 @@ namespace SuperDuperMarket
     public partial class FormDeletar : Form
     {
         private string itemSelecionado;
-        //private string connString = "Host=localhost;Username=postgres;Password=1307;Database=dbsuperduper";
+        ////Chamando a função get da classe Conexao.
         static string connString = Conexao.ConnString;
         public FormDeletar()
         {
